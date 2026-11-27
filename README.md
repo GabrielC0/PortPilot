@@ -55,17 +55,15 @@ MIT. Voir [LICENSE](./LICENSE).
 
 ## Préparer une publication GitHub
 
-PortPilot est préparé pour une première version `v0.1.0`. Pour le publier toi-même :
+Le dépôt public [GabrielC0/PortPilot](https://github.com/GabrielC0/PortPilot) a été créé vide. Le code n'y a pas été envoyé; le remote `origin` est déjà configuré dans le dépôt local. Pour publier toi-même la version préparée :
 
-1. Crée un dépôt GitHub public nommé `PortPilot`, sans générer de README ni de licence.
-2. Depuis ce dossier, ajoute le dépôt distant et envoie la branche et le tag locaux :
+1. Depuis ce dossier, envoie la branche et le tag locaux :
 
    ```powershell
-   git remote add origin https://github.com/<ton-compte>/PortPilot.git
    git push -u origin main
    git push origin v0.1.0
    ```
 
-3. Crée une Release GitHub à partir du tag `v0.1.0` et joins `dist/PortPilot-v0.1.0.zip` ainsi que son fichier `.sha256`.
+2. Crée une Release GitHub à partir du tag `v0.1.0` et joins `dist/PortPilot-v0.1.0.zip` ainsi que son fichier `.sha256`.
 
 Le ZIP est une version portable : il n'y a pas d'installateur ni de dépendance à télécharger.
